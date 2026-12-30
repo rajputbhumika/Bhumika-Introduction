@@ -25,6 +25,10 @@ I enjoy learning how things work, trying out new tools, and turning ideas into p
 
 **Currently learning and working with:** HTML · CSS · JavaScript
 
+## Collaboration
+
+I also work on collaborative technology projects with **Rajput-verse**, learning and building alongside a team.
+
 ## What You'll Find Here
 
 A growing collection of experiments, learning projects, ideas, and work-in-progress explorations.
